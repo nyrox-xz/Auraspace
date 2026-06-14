@@ -50,11 +50,7 @@ AuraSpace is built for modular growth and future intelligence integration. Next 
 - expanding workspace modules for project briefs, resource libraries, and sprint planning
 - introducing user settings, theme presets, and keyboard shortcuts
 - supporting task import/export and cross-device persistence
-
-## License
-MIT
-
-How I Built AuraSpace with GitHub Copilot
+# How I Built AuraSpace with GitHub Copilot
 Building this project as a solopreneur, GitHub Copilot acted as my AI pair programmer, significantly accelerating my development speed. Key areas where Copilot supported me include:
 
 Code Scaffolding: Rapidly generating the React component structure and boilerplate code for the dashboard, allowing me to focus on high-level logic and UI design.
@@ -64,3 +60,7 @@ Debugging & Refactoring: Using Copilot Chat to troubleshoot state management iss
 Architectural Planning: Iterating on the project structure and ensuring modularity, keeping the app ready for future intelligence-driven scaling.
 
 Documentation: Utilizing Copilot to synthesize my project goals into this well-structured documentation.
+
+## License
+MIT
+
